@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archana M | Healthcare AI & Data</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg1:#0b1220;--bg2:#020617;--card:rgba(255,255,255,0.06);--card-2:rgba(255,255,255,0.08);--border:rgba(255,255,255,0.12);--text:#e5e7eb;--muted:#94a3b8}
+    *{box-sizing:border-box;margin:0;padding:0;font-family:'Inter',system-ui}
+    body{background:linear-gradient(135deg,var(--bg1),var(--bg2));color:var(--text)}
+    .wrap{max-width:1100px;margin:auto;padding:24px}
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+    nav a{color:var(--muted);margin-left:16px;text-decoration:none}
+    nav a:hover{color:#fff}
+    .hero{text-align:center;padding:60px 0}
+    .hero h1{font-size:36px;margin-bottom:10px;line-height:1.3}
+    .hero p{color:var(--muted);max-width:700px;margin:auto}
+    section{margin-top:40px}
+    h2{margin-bottom:15px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .card{background:var(--card);border:1px solid var(--border);padding:18px;border-radius:14px}
+    .card:hover{background:var(--card-2);transform:translateY(-4px);transition:0.3s}
+    ul li{margin-bottom:6px;color:var(--muted);font-size:14px}
+    .small{color:var(--muted);font-size:13px}
+    footer{text-align:center;margin-top:40px;color:#64748b}
+    a{color:#c7d2fe;text-decoration:none}
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h3>Archana M</h3>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Building AI-powered Clinical Systems & Healthcare Data Solutions</h1>
+  <p>Healthcare Data & AI Specialist with Pharm.D + MSc Health Informatics. Focused on clinical AI, RAG systems, and healthcare data pipelines.</p>
+</section>
+
+<section id="about">
+  <h2>Professional Summary</h2>
+  <div class="card">
+    <p>Healthcare Data & AI Specialist experienced in medical coding, clinical data analysis, and AI-driven healthcare solutions. Skilled in SQL, Python, Machine Learning, and Retrieval-Augmented Generation (RAG). Hands-on experience building clinical data pipelines and healthcare knowledge retrieval systems with a focus on reliability and interpretability.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Drug Interaction Checker</h3>
+      <ul>
+        <li>Full-stack app for drug–drug, drug–food, drug–disease interaction analysis</li>
+        <li>Flask APIs for real-time interaction detection</li>
+        <li>OCR-based prescription upload for automated drug extraction</li>
+        <li>Severity classification (critical/moderate/minor)</li>
+        <li>Doctor & Patient UI for usability</li>
+      </ul>
+      <p class="small">Improves medication safety through intelligent interaction detection</p>
+      <div style="margin-top:10px;">
+        <a href="https://github.com/archuna11/drug-interaction-checker" target="_blank">🔗 GitHub</a>
+        &nbsp;&nbsp;
+        <a href="https://drug-interaction-checker.onrender.com/" target="_blank">🚀 Live App</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Graph-Based Medical Coding System</h3>
+      <ul>
+        <li>Built Neo4j knowledge graph from hierarchical medical JSON data</li>
+        <li>Modeled ICD-style relationships and cross-references</li>
+        <li>Enabled structured clinical code navigation</li>
+      </ul>
+      <p class="small">Enhances structured clinical knowledge retrieval using graph relationships</p>
+    </div>
+
+    <div class="card">
+      <h3>General OPD Management System</h3>
+      <ul>
+        <li>Patient registration, appointments, and record management</li>
+        <li>Authentication, database integration, reporting</li>
+        <li>Lab & Radiology API integration</li>
+      </ul>
+      <p class="small">Streamlines outpatient workflows and improves clinical data accessibility</p>
+      <div style="margin-top:10px;">
+        <a href="https://github.com/archuna11/general-opd-system" target="_blank">🔗 GitHub</a>
+        &nbsp;&nbsp;
+        <a href="https://general-opd-system.onrender.com/login" target="_blank">🚀 Live App</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card">
+      <p><b>AI/ML:</b> RAG, GraphRAG, Machine Learning, Model Evaluation</p>
+      <p><b>Programming:</b> Python (Pandas, NumPy, Scikit-learn), SQL, HTML, CSS</p>
+      <p><b>Visualization:</b> Matplotlib, Seaborn</p>
+      <p><b>Tools:</b> Flask, LangChain, Jupyter</p>
+      <p><b>LLMs:</b> Ollama, Sentence Transformers, Embeddings</p>
+      <p><b>Databases:</b> MongoDB, FAISS, Chroma</p>
+      <p><b>Healthcare:</b> ICD-10, CPT, HCPCS, EHR, CDSS</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>AI/ML Intern — Clinical AI</h3>
+      <p class="small">Dec 2025 – Apr 2026</p>
+      <ul>
+        <li>Developed medical coding scenarios with ICD assignment</li>
+        <li>Performed ICD-9 → ICD-10 mapping and structured JSON datasets</li>
+        <li>Built data pipelines using PyPDF & PyMuPDF</li>
+        <li>Evaluated LLMs (MedLLaMA, Qwen, Phi-3) for clinical performance</li>
+        <li>Implemented RAG pipelines (FAISS, Chroma, MongoDB)</li>
+        <li>Optimized retrieval using embeddings, BM25, cosine similarity</li>
+        <li>Explored GraphRAG for contextual knowledge retrieval</li>
+        <li>Validated multilingual outputs (English–Telugu)</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Medical Coding Specialist</h3>
+      <p class="small">Aug 2022 – Apr 2023</p>
+      <ul>
+        <li>Assigned ICD-10 & CPT codes with high accuracy</li>
+        <li>Ensured HIPAA-compliant documentation</li>
+        <li>Improved documentation quality and reduced discrepancies</li>
+        <li>Collaborated with clinical teams for accurate data capture</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="card">
+    <p>MSc Health Informatics & Analytics — The Apollo University (2024–2026)</p>
+    <p>Doctor of Pharmacy (Pharm.D) — Bharat School of Pharmacy (2016–2022)</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: archuna1102@gmail.com</p>
+    <p>
+      <a href="https://github.com/archuna11" target="_blank">GitHub</a> |
+      <a href="https://www.linkedin.com/in/archana-m-150328290" target="_blank">LinkedIn</a>
+    </p>
+  </div>
+</section>
+
+<footer>© 2026 Archana M</footer>
+
+</div>
+</body>
+</html>
